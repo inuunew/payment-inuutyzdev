@@ -10,6 +10,20 @@ jobs:
       - name: Ekstrak proyek
         run: |
           if [ -f JbCanvas-tahap1.zip ]; then unzip -oq JbCanvas-tahap1.zip; fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build miniPaint dari sumber
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+        run: |
+          cd minipaint-src
+          npm ci
+          npm run build
+          test -f dist/bundle.js
+          rm -f dist/*.map
+          rm -rf ../app/src/main/assets/minipaint/dist
+          cp -r dist ../app/src/main/assets/minipaint/dist
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
