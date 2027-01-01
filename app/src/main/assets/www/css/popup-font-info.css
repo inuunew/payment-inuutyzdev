@@ -1,0 +1,58 @@
+
+/* ===== Popup unduhan (tidak bisa ditutup) ===== */
+#eg-dl{position:fixed;inset:0;z-index:2147482000;background:rgba(10,20,50,.62);display:flex;align-items:center;justify-content:center;padding:24px;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+#eg-dl[hidden]{display:none}
+#eg-dl .dl-card{width:100%;max-width:320px;background:#fff;border-radius:20px;padding:22px 20px 20px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.35);font-family:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif}
+#eg-dl .dl-title{font-weight:800;font-size:17px;color:#111827}
+#eg-dl .dl-sub{font-size:12.5px;color:#64748b;margin-top:6px;line-height:1.5}
+#eg-dl .dl-bar{height:12px;border-radius:99px;background:#dbe4f5;margin-top:18px;overflow:hidden}
+#eg-dl .dl-bar i{display:block;height:100%;width:1%;background:linear-gradient(90deg,#1d4ed8,#3b82f6);border-radius:99px}
+#eg-dl .dl-pct{margin-top:10px;font-weight:800;font-size:22px;color:#1d4ed8}
+
+/* ===== Pemilih font dengan preview (Custom font) ===== */
+.egf-btn{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-radius:14px;border:1.5px solid #c7d4ee;background:#f6f9ff;color:#111827;font-size:19px;line-height:1.25;cursor:pointer;-webkit-user-select:none;user-select:none}
+.egf-btn:active{background:#eaf0ff}
+.egf-cur{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.egf-chev{color:#1d4ed8;font-size:14px}
+#egf-sheet{position:fixed;inset:0;z-index:2147481000;display:none}
+#egf-sheet.on{display:block}
+#egf-sheet .egf-bd{position:absolute;inset:0;background:rgba(10,20,50,.55)}
+#egf-sheet .egf-sh{position:absolute;left:0;right:0;bottom:0;top:5vh;background:#fff;border-radius:20px 20px 0 0;display:flex;flex-direction:column;overflow:hidden;font-family:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif}
+#egf-sheet .egf-hd{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 10px;font-weight:800;font-size:16px;color:#111827}
+#egf-sheet .egf-x{width:34px;height:34px;border-radius:50%;background:#e8eef9;color:#1d4ed8;text-align:center;line-height:34px;font-size:22px;font-weight:700;cursor:pointer}
+#egf-sheet .egf-pv{margin:0 16px;height:32vh;background:#e8eef9;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 auto}
+#egf-sheet .egf-pv canvas{max-width:100%;max-height:100%;border-radius:6px}
+#egf-sheet .egf-cap{margin:6px 16px 0;font-size:11.5px;color:#64748b;line-height:1.4}
+#egf-sheet .egf-q{margin:10px 16px 4px;padding:10px 12px;border-radius:12px;border:1.5px solid #c7d4ee;background:#fff;font:600 14px 'Plus Jakarta Sans',system-ui,sans-serif;color:#111827;outline:none;flex:0 0 auto}
+#egf-sheet .egf-list{position:relative;flex:1;overflow-y:auto;padding:0 16px 24px;-webkit-overflow-scrolling:touch}
+#egf-sheet .egf-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;margin-top:8px;border-radius:12px;background:#f6f9ff;border:1.5px solid transparent;cursor:pointer}
+#egf-sheet .egf-row.on{border-color:#1d4ed8;background:#eaf0ff}
+#egf-sheet .egf-n{font-size:23px;color:#111827;line-height:1.25;opacity:.3;transition:opacity .2s;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#egf-sheet .egf-row.ready .egf-n{opacity:1}
+#egf-sheet .egf-ck{flex:0 0 auto;width:22px;height:22px;border-radius:50%;border:2px solid #c7d4ee;box-sizing:border-box;color:#fff;font:800 13px/18px sans-serif;text-align:center}
+#egf-sheet .egf-row.on .egf-ck{background:#1d4ed8;border-color:#1d4ed8}
+#egf-sheet .egf-row.on .egf-ck::after{content:"\2713"}
+#egf-sheet .egf-empty{padding:18px 4px;color:#64748b;font-size:13px}
+
+/* ===== Tombol info + halaman Tentang Developer ===== */
+.eg-info{margin-left:auto;flex:none;box-sizing:border-box;width:30px;height:30px;border-radius:50%;border:2.5px solid #1d4ed8;color:#1d4ed8;font:800 17px/25px 'Plus Jakarta Sans',system-ui,sans-serif;text-align:center;cursor:pointer;-webkit-user-select:none;user-select:none}
+.eg-info:active{background:#e8eef9}
+#eg-dev{position:fixed;inset:0;z-index:2147481500;background:#fff;overflow-y:auto;-webkit-overflow-scrolling:touch;font-family:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif;color:#111827}
+#eg-dev[hidden]{display:none}
+#eg-dev .dv-wrap{min-height:100%;display:flex;flex-direction:column;box-sizing:border-box;padding:0 20px 20px}
+#eg-dev .dv-top{display:flex;align-items:center;gap:22px;padding:18px 0 6px}
+#eg-dev .dv-back{width:36px;font-size:28px;font-weight:800;line-height:1;cursor:pointer;-webkit-user-select:none;user-select:none}
+#eg-dev .dv-ttl{font-size:20px;font-weight:800}
+#eg-dev .dv-logo{display:block;width:200px;height:200px;border-radius:50%;margin:14px auto 12px;object-fit:cover;background:#1748db}
+#eg-dev .dv-by{text-align:center;color:#6b7280;font-size:14px;margin-bottom:16px}
+#eg-dev .dv-btn{display:flex;align-items:center;justify-content:center;height:52px;border-radius:14px;background:#eff2ff;font-weight:800;font-size:17px;margin-bottom:11px;cursor:pointer;-webkit-user-select:none;user-select:none}
+#eg-dev .dv-btn:active{background:#e0e6ff}
+#eg-dev .dv-h{font-weight:800;font-size:18px;margin:20px 0 10px}
+#eg-dev .dv-proj{display:flex;align-items:center;justify-content:space-between;height:47px;padding:0 16px;border:1.5px solid #dde3f0;border-radius:14px;font-weight:800;font-size:17px;cursor:pointer;-webkit-user-select:none;user-select:none}
+#eg-dev .dv-proj:active{background:#f6f8ff}
+#eg-dev .dv-proj span:last-child{color:#6b7280;font-size:20px;font-weight:600}
+#eg-dev .dv-sp{flex:1;min-height:28px}
+#eg-dev .dv-donate{display:flex;align-items:center;justify-content:center;height:55px;border-radius:16px;background:#0045ff;color:#fff;font-weight:800;font-size:18px;cursor:pointer;-webkit-user-select:none;user-select:none}
+#eg-dev .dv-donate:active{opacity:.9}
+#eg-dev .dv-ver{text-align:center;color:#6b7280;font-size:13px;margin-top:22px}
+

@@ -1,0 +1,8 @@
+#tb-ov{position:absolute}
+#tb{display:flex;flex-direction:column;gap:8px;margin:12px 0}
+#tb-ed{display:flex;flex-direction:column;gap:8px}
+#tb-ed[hidden]{display:none}
+#tb label{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#tb input[type=range],#tb select{width:60%}
+#tb button,#tb textarea,#tb select{font:inherit;padding:10px;border-radius:10px;border:1px solid #8886;background:transparent;color:inherit}
+#tb option{color:#000}

@@ -1,0 +1,7 @@
+
+@font-face{font-family:'Plus Jakarta Sans';src:url(/jb/fonts/plusjakartasans.woff2) format('woff2');font-weight:200 800;font-style:normal;font-display:block}
+@font-face{font-family:'Archivo Black';src:url(/jb/fonts/archivoblack.woff2) format('woff2');font-weight:400;font-style:normal;font-display:block}
+html,body{margin:0;height:100%;background:#1748db;font-family:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+/* aplikasi mandiri: tidak ada halaman sebelumnya, jadi tombol kembali disembunyikan */
+.ejb-pg .ejb-back{display:none !important}
+.ejb-pg .ejb-top{padding-left:16px}
